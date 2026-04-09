@@ -1,0 +1,125 @@
+body{
+  margin: auto;
+  background-color:rgb(79, 79, 79)
+}
+#arriba{
+  background: rgb(193, 189, 189);
+  margin-bottom:10px;
+}
+.arriba{
+ display: flex;            
+  align-items: center;       
+  justify-content: space-between; 
+  padding: 10px;
+}
+.fotologo{
+  width:150px;
+  max-width:100%;
+  height: 90px;
+  margin-left:2px;
+}
+.arriba h1{ 
+    flex: 1;
+  text-align:center;
+
+}
+.arriba nav{
+ display: flex;
+  gap: 15px;
+}
+.arriba nav a{
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+h2{ 
+  text-align:center; 
+  font-family:sans-serif; 
+  font-size: 24px;
+}
+
+.carta{ 
+  background:rgba(184, 174, 174, 0.42); 
+  width:75%; 
+  max-width:100%; 
+ 
+  margin:auto; 
+  border-radius: 10px; 
+  border: 7px solid rgb(203, 197, 197); 
+  box-shadow:10px 15px 10px 3px black;
+}
+
+/* CONTENEDOR GENERAL */
+
+.box{
+  padding: 10px;
+}
+
+.contenedor-fieldset{
+   display: flex;  
+  justify-content:space-between;
+  width:100%;
+  max-width:100%;
+   gap: 20px;
+}
+/* TITULOS */
+.titulos{
+  display: flex;
+  justify-content: space-between;
+}
+
+.tarjeta,
+.empresa{
+  font-size: 20px;
+  margin: 0;
+}
+
+.tarjerta{
+  float: left;
+}
+
+/* TEXTOS */
+.contenido{
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.izquierda, .derecha{
+  width: 48%;
+
+}
+
+legend{
+  font-size: 20px;
+  font-weight: bold;
+}
+.contactos{
+    justify-content: center;
+    text-align: center;
+    font-size:22px;
+    margin-bottom: 20px;
+    
+}
+
+h4:hover{
+ color:aqua;
+}
+.redes{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.wap, .instagram{
+  display: block;
+text-align: center;
+  font-family: sans-serif;
+  font-size: 20px;
+
+}
+
+.izquierda p, .derecha p{
+  text-shadow:1px 0 0 rgb(158, 155, 155);
+}
